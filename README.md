@@ -18,3 +18,7 @@ Another Dino glitch or smth idk
 <img width="628" height="310" alt="Screenshot_5-11-2026_16495_pony town" src="https://github.com/user-attachments/assets/bc661386-87bf-4936-b2ad-647a805549c4" />
 
 I'm seeing ts too often bye😭😭😭😭
+
+<img width="1160" height="2069" alt="IMG_1029" src="https://github.com/user-attachments/assets/914bd402-0931-40c4-aafb-84ef239b22bd" />
+
+I kid u not 😭😭
