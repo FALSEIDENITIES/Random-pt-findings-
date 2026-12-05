@@ -22,3 +22,7 @@ I'm seeing ts too often bye😭😭😭😭
 <img width="1160" height="2069" alt="IMG_1029" src="https://github.com/user-attachments/assets/914bd402-0931-40c4-aafb-84ef239b22bd" />
 
 I kid u not 😭😭
+
+<img width="4284" height="5712" alt="IMG_1147" src="https://github.com/user-attachments/assets/3c810486-3634-47b3-9919-d507532b8825" />
+
+"Not again" 😭😭😭😭
