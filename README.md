@@ -26,3 +26,6 @@ I kid u not 😭😭
 <img width="4284" height="5712" alt="IMG_1147" src="https://github.com/user-attachments/assets/3c810486-3634-47b3-9919-d507532b8825" />
 
 "Not again" 😭😭😭😭
+
+<img width="4284" height="5712" alt="IMG_1210" src="https://github.com/user-attachments/assets/032ce588-7223-4acc-9415-82f879199014" />
+
