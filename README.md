@@ -29,3 +29,5 @@ I kid u not 😭😭
 
 <img width="4284" height="5712" alt="IMG_1210" src="https://github.com/user-attachments/assets/032ce588-7223-4acc-9415-82f879199014" />
 
+<img width="1576" height="2100" alt="IMG_1239" src="https://github.com/user-attachments/assets/8490c17e-c60d-4d9a-bd2b-11bdc25df601" />
+"okay lets get you back into bed grandma “ FUCK U DINO😭😭😭
